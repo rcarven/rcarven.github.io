@@ -5102,3 +5102,82 @@ article.post.welcome-bio {
 		padding: 0.25rem 0.65rem !important;
 	}
 }
+
+/* Full-width odd card in .posts grid & Constelaciones Literary Card */
+#main > .posts > article.post-featured-card {
+	width: 100%;
+	border-left-width: 0;
+}
+
+#main > .posts > article.post-featured-card > p {
+	max-width: 48rem;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.project-tagline {
+	margin: -0.75rem auto 1.25rem auto !important;
+	font-style: italic;
+	font-size: 0.95rem;
+	color: #5b5270;
+	text-align: center !important;
+}
+
+.project-tagline span {
+	font-style: normal;
+	font-size: 0.88rem;
+	opacity: 0.85;
+}
+
+.project-logo-frame {
+	max-width: 240px !important;
+	margin: 1.5rem auto 2rem auto !important;
+	padding: 2rem;
+	background: #FAF8F5;
+	border: 1px solid #e8dcf0;
+	border-radius: 16px;
+	box-shadow: 0 6px 20px rgba(30, 25, 45, 0.06);
+	transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-logo-frame:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 10px 26px rgba(140, 59, 43, 0.14);
+}
+
+.project-logo-frame img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.tech-stack-line {
+	font-size: 0.88rem;
+	line-height: 1.9;
+	margin-bottom: 1.25rem;
+	text-align: center !important;
+}
+
+.tech-stack-line code {
+	margin: 0.15rem;
+}
+
+.language-note {
+	font-size: 0.88rem;
+	color: #5b5270;
+	background: rgba(232, 220, 240, 0.28);
+	border-left: 3px solid #8C3B2B;
+	padding: 0.75rem 1rem;
+	border-radius: 0 10px 10px 0;
+	text-align: left !important;
+	margin-bottom: 1.75rem;
+}
+
+.badge-pill.lang-es {
+	background: #8C3B2B;
+	color: #FAF8F5;
+	padding: 0.15rem 0.55rem;
+	font-size: 0.7rem;
+	margin-right: 0.45rem;
+	vertical-align: middle;
+}
