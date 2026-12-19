@@ -5103,36 +5103,11 @@ article.post.welcome-bio {
 	}
 }
 
-/* Full-width odd card in .posts grid & Constelaciones Literary Card */
-#main > .posts > article.post-featured-card {
-	width: 100%;
-	border-left-width: 0;
-}
-
-#main > .posts > article.post-featured-card > p {
-	max-width: 48rem;
-	margin-left: auto;
-	margin-right: auto;
-}
-
-.project-tagline {
-	margin: -0.75rem auto 1.25rem auto !important;
-	font-style: italic;
-	font-size: 0.95rem;
-	color: #5b5270;
-	text-align: center !important;
-}
-
-.project-tagline span {
-	font-style: normal;
-	font-size: 0.88rem;
-	opacity: 0.85;
-}
-
+/* Constelaciones Literary Project Logo & Language Note */
 .project-logo-frame {
-	max-width: 240px !important;
+	max-width: 220px !important;
 	margin: 1.5rem auto 2rem auto !important;
-	padding: 2rem;
+	padding: 1.75rem;
 	background: #FAF8F5;
 	border: 1px solid #e8dcf0;
 	border-radius: 16px;
@@ -5151,19 +5126,20 @@ article.post.welcome-bio {
 	height: auto;
 }
 
-.tech-stack-line {
-	font-size: 0.88rem;
-	line-height: 1.9;
-	margin-bottom: 1.25rem;
-	text-align: center !important;
+.project-logo-compact {
+	max-width: 165px !important;
+	margin: 1.5rem auto 2rem auto !important;
+	padding: 1.25rem;
 }
 
-.tech-stack-line code {
-	margin: 0.15rem;
+.about-logo-frame {
+	max-width: 190px !important;
+	margin: 1.5rem 0 2rem 0 !important;
+	padding: 1.5rem;
 }
 
 .language-note {
-	font-size: 0.88rem;
+	font-size: 0.9rem;
 	color: #5b5270;
 	background: rgba(232, 220, 240, 0.28);
 	border-left: 3px solid #8C3B2B;
@@ -5178,6 +5154,6 @@ article.post.welcome-bio {
 	color: #FAF8F5;
 	padding: 0.15rem 0.55rem;
 	font-size: 0.7rem;
-	margin-right: 0.45rem;
+	margin-right: 0.35rem;
 	vertical-align: middle;
 }
