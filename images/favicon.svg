@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <style>
+    .orbit {
+      fill: none;
+      stroke: #1E293B;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+    }
+    .planet {
+      fill: #1E293B;
+    }
+    .star {
+      fill: #E07A5F;
+    }
+    @media (prefers-color-scheme: dark) {
+      .orbit { stroke: #F1F5F9; }
+      .planet { fill: #F1F5F9; }
+      .star { fill: #F29E79; }
+    }
+  </style>
+  <path class="orbit" d="M 45.81 26.14 A 15 15 0 1 1 37.86 18.19" />
+  <path class="orbit" d="M 10.57 44.88 A 25 25 0 1 1 19.12 53.43" />
+  <circle class="star" cx="32" cy="32" r="5.5" />
+  <circle class="planet" cx="42.61" cy="21.39" r="2.6" />
+  <circle class="planet" cx="14.32" cy="49.68" r="3" />
+</svg>
